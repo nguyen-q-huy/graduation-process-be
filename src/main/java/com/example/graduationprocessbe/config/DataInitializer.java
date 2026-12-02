@@ -35,6 +35,8 @@ public class DataInitializer implements ApplicationRunner {
     private final DemoDataSeeder demoDataSeeder;
     private final CoreWorkflowService workflowService;
     private final FacultyWorkflowUpgrade facultyWorkflowUpgrade;
+    private final LecturerDirectorySeeder lecturerDirectorySeeder;
+    private final Book2DemoSeeder book2DemoSeeder;
 
     @Override
     @Transactional
@@ -64,6 +66,8 @@ public class DataInitializer implements ApplicationRunner {
             demoDataSeeder.seed();
 
         }
+        lecturerDirectorySeeder.apply();
+        book2DemoSeeder.apply();
         if (userRoleRepository.countActiveGlobalAdmins()==0)
             throw new IllegalStateException("Cần ít nhất một ADMIN toàn hệ thống đang hoạt động");
         log.info("Versioned RBAC/menu initialization completed.");
