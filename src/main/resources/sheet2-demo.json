@@ -1,0 +1,871 @@
+{
+ "lecturers": [
+  {
+   "email": "trucntt@uit.edu.vn",
+   "name": "Nguyễn Thị Thanh Trúc"
+  },
+  {
+   "email": "toannt@uit.edu.vn",
+   "name": "Nguyễn Tấn Toàn"
+  },
+  {
+   "email": "huongntx@uit.edu.vn",
+   "name": "Nguyễn Thị Xuân Hương"
+  },
+  {
+   "email": "hoannc@uit.edu.vn",
+   "name": "Nguyễn Công Hoan"
+  },
+  {
+   "email": "duchm@uit.edu.vn",
+   "name": "Huỳnh Minh Đức"
+  },
+  {
+   "email": "dungta@uit.edu.vn",
+   "name": "Trần Anh Dũng"
+  },
+  {
+   "email": "yentth@uit.edu.vn",
+   "name": "Trần Thị Hồng Yến"
+  },
+  {
+   "email": "tronglt@uit.edu.vn",
+   "name": "Lê Thanh Trọng"
+  },
+  {
+   "email": "tuanlv@uit.edu.vn",
+   "name": "Lê Văn Tuấn"
+  },
+  {
+   "email": "dongnt@uit.edu.vn",
+   "name": "Nguyễn Trịnh Đông"
+  },
+  {
+   "email": "trinhhhtm@uit.edu.vn",
+   "name": "Huỳnh Hồ Thị Mộng Trinh"
+  },
+  {
+   "email": "anqck@uit.edu.vn",
+   "name": "Quan Chí Khánh An"
+  },
+  {
+   "email": "dungdv@uit.edu.vn",
+   "name": "Đặng Việt Dũng"
+  },
+  {
+   "email": "dungdna@uit.edu.vn",
+   "name": "Đinh Nguyễn Anh Dũng"
+  }
+ ],
+ "theses": [
+  {
+   "title": "Phát triển trò chơi giúp trẻ em học ngôn ngữ hoặc toán học, sử dụng AI để tùy chỉnh nội dung",
+   "description": "Trò chơi giáo dục tích hợp AI",
+   "lecturer": "trucntt@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "23520410",
+     "name": "Phạm Khánh Giang"
+    }
+   ]
+  },
+  {
+   "title": "Xây dựng ứng dụng quản lý khách sạn",
+   "description": "",
+   "lecturer": "huongntx@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22521107",
+     "name": "Trần Ngọc Phú"
+    },
+    {
+     "mssv": "22520118",
+     "name": "Trần Gia Bảo"
+    }
+   ]
+  },
+  {
+   "title": "Xây dựng ứng dụng quản lý chung cư mini",
+   "description": "",
+   "lecturer": "huongntx@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22521613",
+     "name": "Võ Trần Minh Tuấn"
+    },
+    {
+     "mssv": "22521598",
+     "name": "Đặng Thái Tuấn"
+    }
+   ]
+  },
+  {
+   "title": "Website mạng xã hội chia sẻ hình ảnh",
+   "description": "",
+   "lecturer": "huongntx@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22520231",
+     "name": "Phạm Tấn Đạt"
+    },
+    {
+     "mssv": "22520338",
+     "name": "Phạm Đức Duy"
+    }
+   ]
+  },
+  {
+   "title": "Xây dựng Website xem phim và đặt vé theo kiến trúc microservices",
+   "description": "",
+   "lecturer": "huongntx@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22521195",
+     "name": "Vũ Hoàng Quân"
+    },
+    {
+     "mssv": "22520243",
+     "name": "Ya Đạt"
+    }
+   ]
+  },
+  {
+   "title": "Xây dựng website bán lẻ thuốc",
+   "description": "",
+   "lecturer": "huongntx@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22520703",
+     "name": "Trương Minh Khôi"
+    },
+    {
+     "mssv": "22520686",
+     "name": "Phạm Lê Khoa"
+    }
+   ]
+  },
+  {
+   "title": "Xây dựng ứng dụng quản lý siêu thị mini",
+   "description": "",
+   "lecturer": "huongntx@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22520539",
+     "name": "Đoàn Quang Huy"
+    },
+    {
+     "mssv": "22520271",
+     "name": "Nguyễn Thành Đức"
+    }
+   ]
+  },
+  {
+   "title": "Phân tích và thiết kế hệ Ticket cho Thương mại điện tử áp dụng AI",
+   "description": "",
+   "lecturer": "hoannc@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "20520537",
+     "name": "Bùi Tuấn Huy"
+    },
+    {
+     "mssv": "22520331",
+     "name": "Nguyễn Lê Bảo Duy"
+    }
+   ]
+  },
+  {
+   "title": "Thiết kế AI Agency với DeepSeek R1",
+   "description": "",
+   "lecturer": "hoannc@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22521518",
+     "name": "Hồ Minh Trí"
+    }
+   ]
+  },
+  {
+   "title": "Tìm hiểu Micro Front End với React",
+   "description": "",
+   "lecturer": "hoannc@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22521439",
+     "name": "Huỳnh Thị Anh Thư"
+    }
+   ]
+  },
+  {
+   "title": "Tìm hiểu về Net Core 8",
+   "description": "",
+   "lecturer": "hoannc@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "23520643",
+     "name": "Phạm Nhật Huy"
+    }
+   ]
+  },
+  {
+   "title": "Tìm hiểu về Node.js v23.7.0",
+   "description": "",
+   "lecturer": "hoannc@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "21521338",
+     "name": "Lê Đăng Quang"
+    }
+   ]
+  },
+  {
+   "title": "Hệ thống chăm sóc khách hàng cho thương mại điện tử (Customer care: Loyalty and CDP)",
+   "description": "",
+   "lecturer": "hoannc@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22521519",
+     "name": "Huỳnh Nhựt Trí"
+    }
+   ]
+  },
+  {
+   "title": "Phát triển trò chơi 2D trên TBDĐ",
+   "description": "Sinh viên liên hệ với thầy sau khi chọn đề tài",
+   "lecturer": "duchm@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22521411",
+     "name": "Lê Quang Thịnh"
+    }
+   ]
+  },
+  {
+   "title": "Ứng dụng quản lý cửa hàng bán thuốc tây",
+   "description": "Sinh viên liên hệ với thầy sau khi chọn đề tài",
+   "lecturer": "duchm@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "20520923",
+     "name": "Đặng Thái Tài"
+    }
+   ]
+  },
+  {
+   "title": "Ứng dụng quản lý quán cafe",
+   "description": "Sinh viên liên hệ với thầy sau khi chọn đề tài",
+   "lecturer": "duchm@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22521132",
+     "name": "Nguyễn Tấn Phúc"
+    }
+   ]
+  },
+  {
+   "title": "Ứng dụng quản lý cửa hàng hoa",
+   "description": "Sinh viên liên hệ với thầy sau khi chọn đề tài",
+   "lecturer": "duchm@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22520324",
+     "name": "Nguyễn Cảnh Duy"
+    }
+   ]
+  },
+  {
+   "title": "Phát triển ứng dụng học từ vựng Tiếng Anh online",
+   "description": "",
+   "lecturer": "dungta@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22520239",
+     "name": "Trần Tiến Đạt"
+    },
+    {
+     "mssv": "22520182",
+     "name": "Phan Văn Đại"
+    }
+   ]
+  },
+  {
+   "title": "Xây dựng game 2D RPG với Unity Engine",
+   "description": "",
+   "lecturer": "dungta@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22520128",
+     "name": "Đặng Lê Bình"
+    },
+    {
+     "mssv": "22520565",
+     "name": "Nguyễn Quốc Huy"
+    }
+   ]
+  },
+  {
+   "title": "Xây dựng website hỗ trợ đặt vé và quản lí rạp chiếu phim",
+   "description": "",
+   "lecturer": "yentth@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22521351",
+     "name": "Nguyễn Công Thành"
+    },
+    {
+     "mssv": "22521615",
+     "name": "Triệu Minh Tuấn"
+    }
+   ]
+  },
+  {
+   "title": "Xây dựng ứng dụng quản lý quán ăn, gọi món nhanh qua QR Code",
+   "description": "Đề tài 1 SV thực hiện, không ghép nhóm",
+   "lecturer": "yentth@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22521108",
+     "name": "Bùi Duy Phúc"
+    }
+   ]
+  },
+  {
+   "title": "Xây dựng website thương mại điện tử về các sản phẩm cầu lông",
+   "description": "",
+   "lecturer": "yentth@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22520596",
+     "name": "Lê Minh Kha"
+    },
+    {
+     "mssv": "22521160",
+     "name": "Hồ Thị Bích Phượng"
+    }
+   ]
+  },
+  {
+   "title": "Xây dựng website soạn thảo và chia sẻ blog",
+   "description": "",
+   "lecturer": "yentth@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22520679",
+     "name": "Nguyễn Thái Đăng Khoa"
+    },
+    {
+     "mssv": "22520629",
+     "name": "Trương Nguyễn Trung Khang"
+    }
+   ]
+  },
+  {
+   "title": "Xây dựng diễn đàn hỏi đáp và chia sẻ kinh nghiệm lập trình",
+   "description": "",
+   "lecturer": "yentth@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22520873",
+     "name": "Nguyễn Đức Minh"
+    },
+    {
+     "mssv": "22520927",
+     "name": "Lê Ngọc Ngà"
+    }
+   ]
+  },
+  {
+   "title": "Xây dựng hệ thống kinh doanh các thiết bị tự động hóa tích hợp chatbot tư vấn",
+   "description": "Đề tài 1 SV thực hiện, không ghép nhóm",
+   "lecturer": "yentth@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22520912",
+     "name": "Lê Xuân Nam"
+    }
+   ]
+  },
+  {
+   "title": "Xây dựng hệ thống hỗ trợ quản lý nghiệp vụ công tác đoàn cho chi đoàn cơ sở",
+   "description": "",
+   "lecturer": "yentth@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22521325",
+     "name": "Đặng Hữu Thắng"
+    },
+    {
+     "mssv": "22521708",
+     "name": "Trần Phương Vy"
+    }
+   ]
+  },
+  {
+   "title": "Xây dựng ứng dụng quản lý chế độ ăn uống và tập thể dục",
+   "description": "Đề tài 1 SV thực hiện, không ghép nhóm",
+   "lecturer": "yentth@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22521083",
+     "name": "Đỗ Văn Phong"
+    }
+   ]
+  },
+  {
+   "title": "Xây dựng website đặt sân bóng",
+   "description": "",
+   "lecturer": "yentth@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22521529",
+     "name": "Vũ Hoàng Trọng Trí"
+    },
+    {
+     "mssv": "22521530",
+     "name": "Huỳnh Minh Triết"
+    }
+   ]
+  },
+  {
+   "title": "Xây dựng ứng dụng di động phòng khám tâm lý",
+   "description": "",
+   "lecturer": "yentth@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "23521445",
+     "name": "Lê Thị Thanh Thanh"
+    }
+   ]
+  },
+  {
+   "title": "Xây dựng ứng dụng quản lý sự kiện và đăt vé trực tuyến",
+   "description": "",
+   "lecturer": "tronglt@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22520147",
+     "name": "Đỗ Trà Ngọc Châu"
+    }
+   ]
+  },
+  {
+   "title": "Xây dựng ứng dụng tạo và quản lý biểu mẫu và báo cáo hỗ trợ công tác thống kê",
+   "description": "",
+   "lecturer": "tronglt@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "20520471",
+     "name": "Nguyễn Ngọc Duy"
+    }
+   ]
+  },
+  {
+   "title": "Xây dựng ứng dụng hỗ trợ học Anh văn có tích hợp AI",
+   "description": "",
+   "lecturer": "tronglt@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22520737",
+     "name": "Hồng Chung Lâm"
+    }
+   ]
+  },
+  {
+   "title": "Phát triển ứng dụng Shop thời trang tích hợp với GenAI hỗ trợ tạo hình ảnh khách hàng thử đồ",
+   "description": "",
+   "lecturer": "dongnt@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22521058",
+     "name": "Nguyễn Thị Hồng Nhung"
+    },
+    {
+     "mssv": "22520487",
+     "name": "Nguyễn Phi Học"
+    }
+   ]
+  },
+  {
+   "title": "Xây dựng game 2D Platformer sử dụng Unity",
+   "description": "",
+   "lecturer": "dongnt@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22521094",
+     "name": "Trần Tuấn Phong"
+    },
+    {
+     "mssv": "20520609",
+     "name": "Vũ Xuân Hoàng Lâm"
+    }
+   ]
+  },
+  {
+   "title": "Phát triển Sàn Thương mại Điện tử cho sản phẩm Công nghệ dựa trên Kiến trúc Multi-tenancy",
+   "description": "",
+   "lecturer": "dongnt@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22520413",
+     "name": "Dương Minh Hiển"
+    },
+    {
+     "mssv": "22520310",
+     "name": "Trịnh Xuân Dương"
+    }
+   ]
+  },
+  {
+   "title": "Xây dựng ứng dụng học tập trực tuyến",
+   "description": "",
+   "lecturer": "trinhhhtm@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22520570",
+     "name": "Phạm Nhật Huy"
+    },
+    {
+     "mssv": "22520406",
+     "name": "Trình Quang Hạo"
+    }
+   ]
+  },
+  {
+   "title": "Phát triển website nghe nhạc trực tuyến với khả năng chịu tải cao",
+   "description": "Đề tài 1 SV thực hiện, không ghép nhóm",
+   "lecturer": "anqck@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22520867",
+     "name": "Lê Ngọc Bảo Minh"
+    }
+   ]
+  },
+  {
+   "title": "Xây dựng đồ thị tri thức từ văn bản pháp lý cho bài toán truy vấn theo ngữ nghĩa",
+   "description": "",
+   "lecturer": "dungdv@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22520020",
+     "name": "Nguyễn Duy Ân"
+    },
+    {
+     "mssv": "22520187",
+     "name": "Bùi Khánh Đang"
+    }
+   ]
+  },
+  {
+   "title": "Xây dựng quản lý chi tiêu cá nhân hỗ trợ nhắc nhở người dùng",
+   "description": "",
+   "lecturer": "huongntx@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22520599",
+     "name": "Nguyễn Minh Kha"
+    },
+    {
+     "mssv": "22520601",
+     "name": "Võ Đức Kha"
+    }
+   ]
+  },
+  {
+   "title": "Phát triển hệ thống quản lý dự án hỗ trợ giám sát công việc và tối ưu quy trình làm việc nhóm",
+   "description": "",
+   "lecturer": "dungdv@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22520688",
+     "name": "Phan Tuấn Anh Khoa"
+    },
+    {
+     "mssv": "22520036",
+     "name": "Vũ Đình An"
+    }
+   ]
+  },
+  {
+   "title": "Ứng dụng thuật toán A* trong phát triển game thể loại bullet hell survivor trong Unity",
+   "description": "",
+   "lecturer": "dungdna@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22521230",
+     "name": "Huỳnh Trần Khánh Quỳnh"
+    }
+   ]
+  },
+  {
+   "title": "Ứng dụng quản lý từ vựng cá nhân với AI gợi ý từ vựng mới",
+   "description": "",
+   "lecturer": "tuanlv@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22521481",
+     "name": "Trần Trung Tín"
+    }
+   ]
+  },
+  {
+   "title": "Xây dựng Website hỗ trợ luyện thi IELTS (reading, listening)",
+   "description": "",
+   "lecturer": "duchm@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22520111",
+     "name": "Nguyễn Hoàng Gia Bảo"
+    },
+    {
+     "mssv": "22520060",
+     "name": "Nguyễn Thế Võ Quyền Anh"
+    }
+   ]
+  },
+  {
+   "title": "Phát triển Trò chơi giúp rèn luyện từ vựng Tiếng Anh trên Thiết bị di động",
+   "description": "",
+   "lecturer": "duchm@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22520346",
+     "name": "Trương Minh Duy"
+    },
+    {
+     "mssv": "22520417",
+     "name": "Nguyễn Hoàng Hiền"
+    }
+   ]
+  },
+  {
+   "title": "Ứng dụng đặt lịch sân cầu lông",
+   "description": "",
+   "lecturer": "huongntx@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22520483",
+     "name": "Võ Tấn Hoàng"
+    }
+   ]
+  },
+  {
+   "title": "Xây dựng hệ thống trả lời câu hỏi về luật giao thông dựa trên mô hình ngôn ngữ lớn",
+   "description": "SV song ngành KHMT và KTPM",
+   "lecturer": "anqck@uit.edu.vn",
+   "students": [
+    {
+     "mssv": "22520669",
+     "name": "Huỳnh Đăng Khoa"
+    }
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "title": "Ứng dụng AI dự đoán bệnh tật từ dữ liệu hình ảnh y tế",
+   "description": "Xây dựng mô hình AI phát hiện bệnh từ ảnh chụp X-ray hoặc MRI sử dụng TensorFlow/Keras",
+   "lecturer": "trucntt@uit.edu.vn",
+   "students": []
+  },
+  {
+   "title": "Hệ thống quản lý chuỗi cung ứng bằng Blockchain",
+   "description": "Tạo ứng dụng truy vết sản phẩm từ nguồn gốc sử dụng Hyperledger Fabric hoặc Ethereum",
+   "lecturer": "trucntt@uit.edu.vn",
+   "students": []
+  },
+  {
+   "title": "Xây dựng hệ thống học trực tuyến có tính năng live-stream và quiz theo thời gian thực",
+   "description": "Nền tảng học trực tuyến với React và Node.js",
+   "lecturer": "trucntt@uit.edu.vn",
+   "students": []
+  },
+  {
+   "title": "Xây dựng mô hình NLP để phân tích sentiment sử dụng Hugging Face và triển khai trên Cloud",
+   "description": "Phân tích cảm xúc người dùng từ bài viết trên mạng xã hội",
+   "lecturer": "trucntt@uit.edu.vn",
+   "students": []
+  },
+  {
+   "title": "Ứng dụng quản lý tài sản phi tập trung (DeFi)",
+   "description": "Tạo ví điện tử hoặc sàn giao dịch mini trên nền tảng Blockchain",
+   "lecturer": "trucntt@uit.edu.vn",
+   "students": []
+  },
+  {
+   "title": "Hệ thống dự đoán giá bất động sản",
+   "description": "Phân tích dữ liệu bất động sản và dự đoán giá dựa trên các mô hình học máy như Random Forest",
+   "lecturer": "trucntt@uit.edu.vn",
+   "students": []
+  },
+  {
+   "title": "Ứng dụng theo dõi sức khỏe tích hợp Cloud Storage",
+   "description": "Sử dụng React Native và Firebase để xây dựng ứng dụng quản lý chỉ số sức khỏe cá nhân",
+   "lecturer": "trucntt@uit.edu.vn",
+   "students": []
+  },
+  {
+   "title": "Hệ thống kiểm thử tự động cho ứng dụng web",
+   "description": "Phát triển framework kiểm thử tự động với Selenium hoặc Cypress",
+   "lecturer": "trucntt@uit.edu.vn",
+   "students": []
+  },
+  {
+   "title": "Tích hợp nhận diện khuôn mặt vào hệ thống an ninh",
+   "description": "Sử dụng OpenCV và Node.js để phát triển hệ thống nhận diện khuôn mặt.",
+   "lecturer": "trucntt@uit.edu.vn",
+   "students": []
+  },
+  {
+   "title": "Xây dựng hệ thống quản lý tài liệu minh bạch và an toàn với IPFS và Blockchain",
+   "description": "Ứng dụng chia sẻ tài liệu phân quyền sử dụng Blockchain",
+   "lecturer": "trucntt@uit.edu.vn",
+   "students": []
+  },
+  {
+   "title": "Ứng dụng quản lý tài chính cá nhân dựa trên AI",
+   "description": "Sử dụng AI để phân tích chi tiêu và đưa ra gợi ý tiết kiệm hiệu quả",
+   "lecturer": "trucntt@uit.edu.vn",
+   "students": []
+  },
+  {
+   "title": "Nghiên cứu áp dụng Blockchain trong giáo dục",
+   "description": "Xây dựng hệ thống lưu trữ và xác thực bằng cấp minh bạch trên Blockchain",
+   "lecturer": "trucntt@uit.edu.vn",
+   "students": []
+  },
+  {
+   "title": "Xây dựng hệ thống phân loại văn bản với AI và NLP",
+   "description": "Ứng dụng Transformer để phân loại và trích xuất thông tin từ tài liệu",
+   "lecturer": "trucntt@uit.edu.vn",
+   "students": []
+  },
+  {
+   "title": "Xây dựng hệ thống gợi ý sách dựa trên sở thích và hành vi người dùng, sử dụng mô hình Collaborative Filtering",
+   "description": "Hệ thống đề xuất sách cá nhân hóa",
+   "lecturer": "trucntt@uit.edu.vn",
+   "students": []
+  },
+  {
+   "title": "Ứng dụng nhận diện ngôn ngữ và dịch tự động",
+   "description": "Sử dụng NLP và LLM để phát triển ứng dụng dịch ngôn ngữ thời gian thực",
+   "lecturer": "trucntt@uit.edu.vn",
+   "students": []
+  },
+  {
+   "title": "Nghiên cứu các giải thuật khuyến nghị và ứng dụng vào hệ thống thương mại điện tử",
+   "description": "",
+   "lecturer": "toannt@uit.edu.vn",
+   "students": []
+  },
+  {
+   "title": "Thực hành Domain-Driven Design trong Retail",
+   "description": "",
+   "lecturer": "hoannc@uit.edu.vn",
+   "students": []
+  },
+  {
+   "title": "Phân tích và thiết kế PRICING ENGINE cho Thương mại điện tử áp dụng AI",
+   "description": "",
+   "lecturer": "hoannc@uit.edu.vn",
+   "students": []
+  },
+  {
+   "title": "Phân tích và thiết kế hệ SEO cho Thương mại điện tử áp dụng AI",
+   "description": "",
+   "lecturer": "hoannc@uit.edu.vn",
+   "students": []
+  },
+  {
+   "title": "Scalling the API Layer",
+   "description": "",
+   "lecturer": "hoannc@uit.edu.vn",
+   "students": []
+  },
+  {
+   "title": "Xây dựng Distributed Locking",
+   "description": "",
+   "lecturer": "hoannc@uit.edu.vn",
+   "students": []
+  },
+  {
+   "title": "Thực hành cài đặt (implement) Search Engine với OpenSearch",
+   "description": "",
+   "lecturer": "hoannc@uit.edu.vn",
+   "students": []
+  },
+  {
+   "title": "Dự đoán trên dữ liệu chuỗi thời gian cầu mua hàng (Purchasing) với Transformer (Time Series Prediction with Transformers)",
+   "description": "",
+   "lecturer": "hoannc@uit.edu.vn",
+   "students": []
+  },
+  {
+   "title": "Tìm hiểu Micro Front End với Flutter",
+   "description": "",
+   "lecturer": "hoannc@uit.edu.vn",
+   "students": []
+  },
+  {
+   "title": "Tìm hiểu Micro Front End với NextJS",
+   "description": "",
+   "lecturer": "hoannc@uit.edu.vn",
+   "students": []
+  },
+  {
+   "title": "Tìm hiểu về Spring Boot 3.3",
+   "description": "",
+   "lecturer": "hoannc@uit.edu.vn",
+   "students": []
+  },
+  {
+   "title": "Phát triển trò chơi 2D trên Web",
+   "description": "Sinh viên liên hệ với thầy sau khi chọn đề tài",
+   "lecturer": "duchm@uit.edu.vn",
+   "students": []
+  },
+  {
+   "title": "Phát triển trò chơi 2D trên máy tính",
+   "description": "Sinh viên liên hệ với thầy sau khi chọn đề tài",
+   "lecturer": "duchm@uit.edu.vn",
+   "students": []
+  },
+  {
+   "title": "Ứng dụng quản lý cửa hàng bán sách",
+   "description": "Sinh viên liên hệ với thầy sau khi chọn đề tài",
+   "lecturer": "duchm@uit.edu.vn",
+   "students": []
+  },
+  {
+   "title": "Ứng dụng quản lý trung tâm bồi dưỡng văn hoá",
+   "description": "Sinh viên liên hệ với thầy sau khi chọn đề tài",
+   "lecturer": "duchm@uit.edu.vn",
+   "students": []
+  },
+  {
+   "title": "Hệ thống luyện phát âm tiếng Anh sử dụng AI",
+   "description": "",
+   "lecturer": "tuanlv@uit.edu.vn",
+   "students": []
+  },
+  {
+   "title": "Nền tảng tạo ứng dụng Low-Code tích hợp AI",
+   "description": "",
+   "lecturer": "tuanlv@uit.edu.vn",
+   "students": []
+  },
+  {
+   "title": "Phát triển ứng dụng học đa ngoại ngữ trên thiết bị di động",
+   "description": "",
+   "lecturer": "dongnt@uit.edu.vn",
+   "students": []
+  },
+  {
+   "title": "Ứng dụng LLMs trong việc tra cứu và hỏi đáp văn bản pháp luật Việt Nam",
+   "description": "",
+   "lecturer": "anqck@uit.edu.vn",
+   "students": []
+  }
+ ],
+ "testStudents": []
+}

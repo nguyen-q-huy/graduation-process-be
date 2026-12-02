@@ -623,8 +623,10 @@ public class ThesisProcessServiceImpl implements ThesisProcessService {
         if (windows.isEmpty()) return;
         OffsetDateTime now=OffsetDateTime.now();
         Map<String,Object> window=windows.getFirst();
-        if (now.isBefore(asOffset(window.get("opens_at"))) || now.isAfter(asOffset(window.get("closes_at"))))
-            throw new IllegalArgumentException("Biểu mẫu bước này chưa mở hoặc đã hết hạn");
+        if (now.isBefore(asOffset(window.get("opens_at"))))
+            throw new IllegalArgumentException("Biểu mẫu bước này chưa mở");
+        if (now.isAfter(asOffset(window.get("closes_at"))))
+            throw new IllegalArgumentException("Biểu mẫu bước này đã hết hạn");
     }
 
     private Task findTask(String taskId) {

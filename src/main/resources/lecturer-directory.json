@@ -1,0 +1,698 @@
+[
+ {
+  "fullName": "Phan Thế Duy",
+  "email": "duypt@uit.edu.vn",
+  "username": "duypt",
+  "photo": null,
+  "expertise": [
+   "Machine Learning & Deep Learning",
+   "An toàn thông tin",
+   "Blockchain & Web3",
+   "Âm thanh & Tiếng nói"
+  ],
+  "topics": [
+   {
+    "title": "Nghiên cứu phương pháp phát hiện lỗ hổng bảo mật trên phần mềm mã nguồn mở/phần mềm đóng bằng mô hình dựa trên dữ liệu",
+    "description": "",
+    "requirements": "Sinh viên chăm chỉ, có thể xếp làm việc tại PTN An toàn thông tin ít nhất 2 buổi/tuần để trao đổi với GV",
+    "maxStudents": 2
+   },
+   {
+    "title": "Phương pháp tự động hóa phát hiện lỗ hổng bảo mật trên hợp đồng thông minh bằng mô hình dựa trên dữ liệu",
+    "description": "",
+    "requirements": "Sinh viên chăm chỉ, có thể xếp làm việc tại PTN An toàn thông tin ít nhất 2 buổi/tuần để trao đổi với GV",
+    "maxStudents": 2
+   },
+   {
+    "title": "Phương pháp phát hiện phần mềm độc hại (mã độc/virus) bằng các mô hình dựa trên dữ liệu",
+    "description": "",
+    "requirements": "Sinh viên chăm chỉ, có thể xếp làm việc tại PTN An toàn thông tin ít nhất 2 buổi/tuần để trao đổi với GV",
+    "maxStudents": 2
+   },
+   {
+    "title": "Nghiên cứu các phương pháp phát hiện lừa đảo/gian lận bằng các mô hình dựa trên dữ liệu text/audio/video (Web Phishing/Voice Phishing (Vishing)/Video Phishing/Web2-Web3)",
+    "description": "",
+    "requirements": "Sinh viên chăm chỉ, có thể xếp làm việc tại PTN An toàn thông tin ít nhất 2 buổi/tuần để trao đổi với GV",
+    "maxStudents": 2
+   }
+  ]
+ },
+ {
+  "fullName": "Nguyễn Văn Kiệt",
+  "email": "kietnv@uit.edu.vn",
+  "username": "kietnv",
+  "photo": "/lecturers/kietnv.jpg",
+  "expertise": [
+   "NLP & Mô hình ngôn ngữ",
+   "Machine Learning & Deep Learning"
+  ],
+  "topics": [
+   {
+    "title": "Xây dựng các công cụ phục vụ tiền xử lý, tri thức ngôn ngữ và xử lý văn bản",
+    "description": "",
+    "requirements": "Sinh viên tuân thủ làm việc theo kế hoạch, báo cáo định kỳ, có khả năng sáng tạo và không ngừng học hỏi. Ưu tiên sinh viên năm 2, 3.",
+    "maxStudents": 2
+   },
+   {
+    "title": "Nghiên cứu và xây dựng các mô hình ngôn ngữ trong các lĩnh vực luật, nông nghiệp, giáo dục (Language Model)",
+    "description": "",
+    "requirements": "Sinh viên tuân thủ làm việc theo kế hoạch, báo cáo định kỳ, có khả năng sáng tạo và không ngừng học hỏi. Ưu tiên sinh viên năm 2, 3.",
+    "maxStudents": 2
+   },
+   {
+    "title": "Nghiên cứu và xây dựng các mô hình xử lý dữ liệu truyền thông xã hội (Social Media Text Processing)",
+    "description": "",
+    "requirements": "Sinh viên tuân thủ làm việc theo kế hoạch, báo cáo định kỳ, có khả năng sáng tạo và không ngừng học hỏi. Ưu tiên sinh viên năm 2, 3.",
+    "maxStudents": 2
+   },
+   {
+    "title": "Nghiên cứu và xây dựng các mô hình xử lý đa nguồn dữ liệu (Mulitimodal Learning)",
+    "description": "",
+    "requirements": "Sinh viên tuân thủ làm việc theo kế hoạch, báo cáo định kỳ, có khả năng sáng tạo và không ngừng học hỏi. Ưu tiên sinh viên năm 2, 3.",
+    "maxStudents": 2
+   }
+  ]
+ },
+ {
+  "fullName": "Nguyễn Thành Luân",
+  "email": "luannt@uit.edu.vn",
+  "username": "luannt",
+  "photo": "/lecturers/luannt.jpg",
+  "expertise": [
+   "NLP & Mô hình ngôn ngữ",
+   "Computer Vision & Ảnh y khoa",
+   "Machine Learning & Deep Learning",
+   "Âm thanh & Tiếng nói"
+  ],
+  "topics": [
+   {
+    "title": "Xây dựng bộ dữ liệu tiếng Việt phục vụ cho các mô hình đa thể thức (Building Vietnamese dataset for multimodal model purposes).",
+    "description": "Tóm tắt đề tài:\n- Xây dựng bộ dữ liệu [hình ảnh, văn bản, giọng nói] (trong đó, văn bản và giọng nói sẽ là mô tả của hình ảnh).\n- Khám phá các tính chất và tương quan giữa các thành phần trong embeddings.\n- Áp dụng vào các bài toán: chú thích ảnh (image and speech captioning), căn chỉnh văn bản và lời nói (text-speech alignment), dịch máy bằng giọng nói không phụ thuộc văn bản (directly speech-to-speech translation),...\nCác bài báo liên quan:\n- SpokenCOCO dataset: http://dx.doi.org/10.18709/PERSCIDO.2017.06.DS80\n- Flickr8K dataset: https://www.jair.org/index.php/jair/article/view/10833",
+    "requirements": "Sinh viên tuân thủ làm việc và báo cáo tiến độ. Có khả năng đọc hiểu tài liệu tiếng Anh. Sáng tạo và có tinh thần trách nhiệm cao.",
+    "maxStudents": 2
+   },
+   {
+    "title": "Vận dụng các mô hình học tự giám sát trong xử lý giọng nói tiếng Việt (Leveraging Self-supervised Learning Models in Vietnamese Speech Processing).",
+    "description": "Tóm tắt đề tài:\n- Hiểu và vận dụng các mô hình học tự giám sát.\n- Áp dụng các mô hình học tự giám sát trong xử lý giọng nói tiếng Việt.\nCác bài báo liên quan:\n- wav2vec 2.0: A Framework for Self-Supervised Learning of Speech Representations (https://dl.acm.org/doi/abs/10.5555/3495724.3496768)\n- HuBERT: Self-Supervised Speech Representation Learning by Masked Prediction of Hidden Units (https://dl.acm.org/doi/abs/10.1109/TASLP.2021.3122291)",
+    "requirements": "Sinh viên tuân thủ làm việc và báo cáo tiến độ. Có khả năng đọc hiểu tài liệu tiếng Anh. Sáng tạo và có tinh thần trách nhiệm cao.",
+    "maxStudents": 2
+   },
+   {
+    "title": "Vận dụng các mô hình ngôn ngữ lớn trong tạo sinh dữ liệu",
+    "description": "",
+    "requirements": "Sinh viên tuân thủ làm việc và báo cáo tiến độ. Có khả năng đọc hiểu tài liệu tiếng Anh. Sáng tạo và có tinh thần trách nhiệm cao.",
+    "maxStudents": 2
+   },
+   {
+    "title": "Xây dựng các bộ dữ liệu giọng nói tiếng Việt",
+    "description": "",
+    "requirements": "Sinh viên tuân thủ làm việc và báo cáo tiến độ. Có khả năng đọc hiểu tài liệu tiếng Anh. Sáng tạo và có tinh thần trách nhiệm cao.",
+    "maxStudents": 2
+   },
+   {
+    "title": "Áp dụng những phương pháp tiếp cận tạo sinh văn bản cho bài toán liên quan dến xử lý giọng nói và âm thanh",
+    "description": "",
+    "requirements": "Sinh viên tuân thủ làm việc và báo cáo tiến độ. Có khả năng đọc hiểu tài liệu tiếng Anh. Sáng tạo và có tinh thần trách nhiệm cao.",
+    "maxStudents": 2
+   }
+  ]
+ },
+ {
+  "fullName": "Đỗ Trọng Hợp",
+  "email": "hopdt@uit.edu.vn",
+  "username": "hopdt",
+  "photo": null,
+  "expertise": [
+   "Computer Vision & Ảnh y khoa",
+   "Machine Learning & Deep Learning",
+   "Dữ liệu & Phân tích dữ liệu"
+  ],
+  "topics": [
+   {
+    "title": "Dự báo hướng di chuyển của xe sử dụng bộ lọc Kalman và học sâu",
+    "description": "",
+    "requirements": "Sinh viên tuân thủ làm việc theo kế hoạch, báo cáo định kỳ, có khả năng sáng tạo và không ngừng học hỏi",
+    "maxStudents": 2
+   },
+   {
+    "title": "Khôi phục ảnh biển số xe giao thông trên đường sử dụng mạng sinh đối kháng",
+    "description": "",
+    "requirements": "Sinh viên tuân thủ làm việc theo kế hoạch, báo cáo định kỳ, có khả năng sáng tạo và không ngừng học hỏi",
+    "maxStudents": 2
+   },
+   {
+    "title": "Dự báo luồng giao thông sử dụng mô hình chuỗi thời gian đa biến và thông tin đồ thị",
+    "description": "",
+    "requirements": "Sinh viên tuân thủ làm việc theo kế hoạch, báo cáo định kỳ, có khả năng sáng tạo và không ngừng học hỏi",
+    "maxStudents": 2
+   },
+   {
+    "title": "Phát hiện hành vi bất thường trong video giám sát nhà trẻ",
+    "description": "",
+    "requirements": "Sinh viên tuân thủ làm việc theo kế hoạch, báo cáo định kỳ, có khả năng sáng tạo và không ngừng học hỏi",
+    "maxStudents": 2
+   },
+   {
+    "title": "Hệ thống mô tả biển báo chỉ đường phức hợp sử dụng học sâu",
+    "description": "",
+    "requirements": "Sinh viên tuân thủ làm việc theo kế hoạch, báo cáo định kỳ, có khả năng sáng tạo và không ngừng học hỏi",
+    "maxStudents": 2
+   },
+   {
+    "title": "Trích xuất thông tin từ ảnh chụp chứng chỉ tiếng anh",
+    "description": "",
+    "requirements": "Sinh viên tuân thủ làm việc theo kế hoạch, báo cáo định kỳ, có khả năng sáng tạo và không ngừng học hỏi",
+    "maxStudents": 2
+   },
+   {
+    "title": "Nhận diện độ tin cậy của tin tức trên mạng xã hội Việt Nam sử dụng học trực tuyến",
+    "description": "",
+    "requirements": "Sinh viên tuân thủ làm việc theo kế hoạch, báo cáo định kỳ, có khả năng sáng tạo và không ngừng học hỏi",
+    "maxStudents": 2
+   },
+   {
+    "title": "Hệ thống mô tả hình ảnh theo thời gian thực cho ứng dụng dữ liệu lớn",
+    "description": "",
+    "requirements": "Sinh viên tuân thủ làm việc theo kế hoạch, báo cáo định kỳ, có khả năng sáng tạo và không ngừng học hỏi",
+    "maxStudents": 2
+   }
+  ]
+ },
+ {
+  "fullName": "Nguyễn Tấn Cầm",
+  "email": "camnt@uit.edu.vn",
+  "username": "camnt",
+  "photo": "/lecturers/camnt.jpg",
+  "expertise": [
+   "Machine Learning & Deep Learning",
+   "An toàn thông tin",
+   "Phần mềm, Web & Mobile"
+  ],
+  "topics": [
+   {
+    "title": "Phát hiện / phân loại mã độc bằng học máy/ học sâu",
+    "description": "",
+    "requirements": "Sinh viên chăm chỉ, có thể sắp xếp báo cáo 1 lần/tuần (online/offline)",
+    "maxStudents": 2
+   },
+   {
+    "title": "Phát hiện tấn công mạng bằng học máy / học sâu",
+    "description": "",
+    "requirements": "Sinh viên chăm chỉ, có thể sắp xếp báo cáo 1 lần/tuần (online/offline)",
+    "maxStudents": 2
+   },
+   {
+    "title": "Viết ứng dụng di động/web phục vụ nghiên cứu bảo mật",
+    "description": "",
+    "requirements": "Sinh viên chăm chỉ, có thể sắp xếp báo cáo 1 lần/tuần (online/offline)",
+    "maxStudents": 2
+   },
+   {
+    "title": "Mạng sinh đối kháng (GAN - Generative Adversarial Networks) và ứng dụng",
+    "description": "",
+    "requirements": "Sinh viên chăm chỉ, có thể sắp xếp báo cáo 1 lần/tuần (online/offline)",
+    "maxStudents": 2
+   },
+   {
+    "title": "Các chủ đề liên quan đến an toàn thông tin khác, sinh viên có thể trao đổi với giảng viên để xác định chủ đề phù hợp",
+    "description": "",
+    "requirements": "Sinh viên chăm chỉ, có thể sắp xếp báo cáo 1 lần/tuần (online/offline)",
+    "maxStudents": 2
+   }
+  ]
+ },
+ {
+  "fullName": "Nguyễn Thị Anh Thư",
+  "email": "thunta@uit.edu.vn",
+  "username": "thunta",
+  "photo": "/lecturers/thunta.jpg",
+  "expertise": [
+   "Machine Learning & Deep Learning",
+   "Dữ liệu & Phân tích dữ liệu"
+  ],
+  "topics": [
+   {
+    "title": "Các đề tài nghiên cứu liên quan đến:",
+    "description": "- Big Data Architecture: Based on Distributed Computing and Cloud Computing\n- Data Quality Management: Based on Data Quality Framework and Artificial Intelligence\n- Big Data Projects in Education and Healthcare: Leveraging Data Analysis and Machine Learning\n\nCác paper liên quan đến chủ đề nghiên cứu:\n1. Budach, Lukas, et al. \"The effects of data quality on machine learning performance.\" arXiv preprint arXiv:2207.14529 (2022).\n2. Ehrlinger, Lisa, and Wolfram Wöß. \"A survey of data quality measurement and monitoring tools.\" Frontiers in big data 5 (2022): 850611.\n3. Taleb, Ikbal, et al. \"Big data quality framework: a holistic approach to continuous quality management.\" Journal of Big Data 8.1 (2021): 76.\n4. Wang, Jin, et al. \"Big data service architecture: a survey.\" Journal of Internet Technology 21.2 (2020): 393-405.\n5. Sun, Zhongtian, et al. \"A brief survey of deep learning approaches for learning analytics on MOOCs.\" Intelligent Tutoring Systems: 17th International Conference, ITS 2021, Virtual Event, June 7–11, 2021, Proceedings 17. Springer International Publishing, 2021.",
+    "requirements": "- Sinh viên có tinh thần trách nhiệm thực hiện theo kế hoạch, báo cáo định kỳ, có khả năng tự học và nghiên cứu kiến thức liên quan.\n- Có kiến thức nền tảng về Data Analysis, Machine Learning và triển khai ứng dụng.",
+    "maxStudents": 2
+   }
+  ]
+ },
+ {
+  "fullName": "Tạ Thu Thủy",
+  "email": "thuyta@uit.edu.vn",
+  "username": "thuyta",
+  "photo": "/lecturers/thuyta.jpg",
+  "expertise": [
+   "Machine Learning & Deep Learning"
+  ],
+  "topics": [
+   {
+    "title": "Nghiên cứu bài toán kiểm tra lỗi và xây dựng ứng dụng sửa lỗi trong bài viết tiếng Anh",
+    "description": "",
+    "requirements": "Sinh viên chăm chỉ, chịu khó; có tinh thần trách nhệm, có khả năng tự học, tự tìm hiểu về các kiến thức liên quan; trao đổi với GVHD thường xuyên.",
+    "maxStudents": 2
+   },
+   {
+    "title": "Nghiên cứu và xác định nhãn quan hệ diễn ngôn trên văn bản",
+    "description": "",
+    "requirements": "Sinh viên chăm chỉ, chịu khó; có tinh thần trách nhệm, có khả năng tự học, tự tìm hiểu về các kiến thức liên quan; trao đổi với GVHD thường xuyên.",
+    "maxStudents": 2
+   },
+   {
+    "title": "Xây dựng bộ dữ liệu có nhãn quan hệ diễn ngôn theo chủ đề cụ thể",
+    "description": "",
+    "requirements": "Sinh viên chăm chỉ, chịu khó; có tinh thần trách nhệm, có khả năng tự học, tự tìm hiểu về các kiến thức liên quan; trao đổi với GVHD thường xuyên.",
+    "maxStudents": 2
+   }
+  ]
+ },
+ {
+  "fullName": "Tô Quốc Huy",
+  "email": "huytq@uit.edu.vn",
+  "username": "huytq",
+  "photo": null,
+  "expertise": [
+   "NLP & Mô hình ngôn ngữ",
+   "Machine Learning & Deep Learning"
+  ],
+  "topics": [
+   {
+    "title": "Các đề tài liên quan đến: Tóm tắt văn bản Tiếng Việt tự động (Automatic text summarization for Vietnamese documents)",
+    "description": "- Áp dụng và phân tích các phương pháp tiên tiến liên quan đến tóm tắt văn bản tự động.\n- Xây dựng bộ dữ liệu cho bài toán tóm tắt các công trình nghiên cứu cho Tiếng Việt.\n\nCác bài báo liên quan:\n- A Survey of Automatic Text Summarization: Progress, Process and Challenges (https://ieeexplore.ieee.org/document/9623462, PDF).\n- Multi-document Summarization via Deep Learning Techniques: A Survey (https://arxiv.org/pdf/2011.04843.pdf).\n- Multi-XScience: A Large-scale Dataset for Extreme Multi-document Summarization of Scientific Articles (https://aclanthology.org/2020.emnlp-main.648/).\n- ViMs: a high-quality Vietnamese dataset for abstractive multi-document summarization (https://link.springer.com/article/10.1007/s10579-020-09495-4)",
+    "requirements": "Sinh viên có khả năng làm việc theo kế hoạch, báo cáo tiến độ định kì; có khả năng đọc hiểu và trình bày bằng Tiếng Anh.",
+    "maxStudents": 2
+   }
+  ]
+ },
+ {
+  "fullName": "Nguyễn Tất Bảo Thiện",
+  "email": "thienntb@uit.edu.vn",
+  "username": "thienntb",
+  "photo": "/lecturers/thienntb.jpg",
+  "expertise": [
+   "Computer Vision & Ảnh y khoa",
+   "Machine Learning & Deep Learning"
+  ],
+  "topics": [
+   {
+    "title": "Phân đoạn khối u/vùng viêm nhiễm trên ảnh Y Khoa (Tin-Y sinh)",
+    "description": "Kiến thức liên quan: Xử lý ảnh, học máy/học sâu, đọc/viết tài liệu tiếng anh",
+    "requirements": "Nghiên cứu, đọc/viết paper, báo cáo định kỳ\n(Ưu tiên sv năm 3, học lực giỏi trở lên)",
+    "maxStudents": 2
+   },
+   {
+    "title": "Chẩn đoán/phân lớp bệnh trên ảnh Y Khoa (Tin-Y sinh)",
+    "description": "Kiến thức liên quan: Xử lý ảnh, học máy/học sâu, đọc/viết tài liệu tiếng anh",
+    "requirements": "Nghiên cứu, đọc/viết paper, báo cáo định kỳ\n(Ưu tiên sv năm 3, học lực giỏi trở lên)",
+    "maxStudents": 2
+   },
+   {
+    "title": "Phân đoạn vùng nhiễm bệnh trên lá cây trồng (Nông nghiệp thông minh)",
+    "description": "Kiến thức liên quan: Xử lý ảnh, học máy/học sâu, đọc/viết tài liệu tiếng anh",
+    "requirements": "Nghiên cứu, đọc/viết paper, báo cáo định kỳ\n(Ưu tiên sv năm 3, học lực giỏi trở lên)",
+    "maxStudents": 2
+   },
+   {
+    "title": "Phát hiện/phân lớp bệnh trên lá cây trồng (Nông nghiệp thông minh)",
+    "description": "Kiến thức liên quan: Xử lý ảnh, học máy/học sâu, đọc/viết tài liệu tiếng anh",
+    "requirements": "Nghiên cứu, đọc/viết paper, báo cáo định kỳ\n(Ưu tiên sv năm 3, học lực giỏi trở lên)",
+    "maxStudents": 2
+   }
+  ]
+ },
+ {
+  "fullName": "Phạm Nguyễn Phúc Toàn",
+  "email": "toanpnp@uit.edu.vn",
+  "username": "toanpnp",
+  "photo": null,
+  "expertise": [
+   "Computer Vision & Ảnh y khoa",
+   "Machine Learning & Deep Learning"
+  ],
+  "topics": [
+   {
+    "title": "Nhận diện đối tượng trong ảnh và video",
+    "description": "",
+    "requirements": "- Về đối tượng: Sinh viên từ năm 3 trở lên.\n- Về kiến thức: Có kiến thức về Computer Vision, Deep Learning và Image Processing, cụ thể về Object Detection, Image Classification, Image Generation.\n- Về kỹ năng: Biết lập trình Python, có khả năng đọc hiểu tài liệu tiếng Anh.\n- Về thái độ: Chăm chỉ, có tinh thần trách nhiệm, thích học hỏi, chủ động trong học tập.\n- Về năng lực: Có khả năng tự học.",
+    "maxStudents": 2
+   },
+   {
+    "title": "Tăng cường dữ liệu ảnh phục vụ cho bài toán phân loại ảnh",
+    "description": "",
+    "requirements": "- Về đối tượng: Sinh viên từ năm 3 trở lên.\n- Về kiến thức: Có kiến thức về Computer Vision, Deep Learning và Image Processing, cụ thể về Object Detection, Image Classification, Image Generation.\n- Về kỹ năng: Biết lập trình Python, có khả năng đọc hiểu tài liệu tiếng Anh.\n- Về thái độ: Chăm chỉ, có tinh thần trách nhiệm, thích học hỏi, chủ động trong học tập.\n- Về năng lực: Có khả năng tự học.",
+    "maxStudents": 2
+   },
+   {
+    "title": "Tạo sinh ảnh bằng mạng GAN và các biến thể",
+    "description": "",
+    "requirements": "- Về đối tượng: Sinh viên từ năm 3 trở lên.\n- Về kiến thức: Có kiến thức về Computer Vision, Deep Learning và Image Processing, cụ thể về Object Detection, Image Classification, Image Generation.\n- Về kỹ năng: Biết lập trình Python, có khả năng đọc hiểu tài liệu tiếng Anh.\n- Về thái độ: Chăm chỉ, có tinh thần trách nhiệm, thích học hỏi, chủ động trong học tập.\n- Về năng lực: Có khả năng tự học.",
+    "maxStudents": 2
+   }
+  ]
+ },
+ {
+  "fullName": "Võ Tấn Khoa",
+  "email": "khoavt@uit.edu.vn",
+  "username": "khoavt",
+  "photo": "/lecturers/khoavt.jpg",
+  "expertise": [
+   "Machine Learning & Deep Learning",
+   "Blockchain & Web3",
+   "Phần mềm, Web & Mobile"
+  ],
+  "topics": [
+   {
+    "title": "Nghiên cứu, phân tích, áp dụng công nghệ Blockchain vào việc thiết kế kiến trúc và xây dựng các ứng dụng hiện đại.",
+    "description": "- Ứng dụng trong giáo dục.\n- Ứng dụng dịch vụ chính phủ.\n- Ứng dụng trong quản lý chuỗi cung ứng.\n- Ứng dụng Defi.",
+    "requirements": "- Có kiến thức về ứng dụng web.\n- Thái độ làm việc nghiêm túc, kiên nhẫn.\nLợi thế:\n- Thông thạo lập trình hướng đối tượng.\n- Sử dụng được các công cụ thiết kế kiến trúc như draw.io.\n- Kỹ năng học tập, báo cáo đỉnh.\n- Ngoại ngữ: tiếng Anh đủ ra trường.",
+    "maxStudents": 2
+   },
+   {
+    "title": "Nghiên cứu các phương pháp cải thiện hiệu suất xử lý cho các ứng dụng trên nền tảng Blockchain.",
+    "description": "",
+    "requirements": "- Có kiến thức về ứng dụng web.\n- Thái độ làm việc nghiêm túc, kiên nhẫn.\nLợi thế:\n- Thông thạo lập trình hướng đối tượng.\n- Sử dụng được các công cụ thiết kế kiến trúc như draw.io.\n- Kỹ năng học tập, báo cáo đỉnh.\n- Ngoại ngữ: tiếng Anh đủ ra trường.",
+    "maxStudents": 2
+   },
+   {
+    "title": "Nghiên cứu, phân tích, áp dụng phương pháp mật mã học và blockchain vào việc xây dựng ví (wallet) điện tử.",
+    "description": "",
+    "requirements": "- Có kiến thức về ứng dụng web.\n- Thái độ làm việc nghiêm túc, kiên nhẫn.\nLợi thế:\n- Thông thạo lập trình hướng đối tượng.\n- Sử dụng được các công cụ thiết kế kiến trúc như draw.io.\n- Kỹ năng học tập, báo cáo đỉnh.\n- Ngoại ngữ: tiếng Anh đủ ra trường.",
+    "maxStudents": 2
+   },
+   {
+    "title": "Nghiên cứu các phương pháp cải thiện hiệu suất lưu trữ cho các ứng dụng trên nền tảng Blockchain.",
+    "description": "",
+    "requirements": "- Có kiến thức về ứng dụng web.\n- Thái độ làm việc nghiêm túc, kiên nhẫn.\nLợi thế:\n- Thông thạo lập trình hướng đối tượng.\n- Sử dụng được các công cụ thiết kế kiến trúc như draw.io.\n- Kỹ năng học tập, báo cáo đỉnh.\n- Ngoại ngữ: tiếng Anh đủ ra trường.",
+    "maxStudents": 2
+   },
+   {
+    "title": "Nghiên cứu, phân tích, đề xuất phương pháp cho việc mở rộng quy mô các ứng dụng trên nền tảng Blockchain.",
+    "description": "- Thân thiện với người dùng lowtech.\n- Tăng cường tốc độ xử lý giao dịch mà vẫn đảm bảo tính an toàn.\n- Nghiên cứu sâu vào các layer của công nghệ Blockchain: layer -1 (tầng node, sức mạnh máy tính), layer 0 (tầng network), layer1 (tầng blockchain - consensus), layer 2 (tầng chuỗi con, chuỗi phụ)",
+    "requirements": "- Có kiến thức về ứng dụng web.\n- Thái độ làm việc nghiêm túc, kiên nhẫn.\nLợi thế:\n- Thông thạo lập trình hướng đối tượng.\n- Sử dụng được các công cụ thiết kế kiến trúc như draw.io.\n- Kỹ năng học tập, báo cáo đỉnh.\n- Ngoại ngữ: tiếng Anh đủ ra trường.",
+    "maxStudents": 2
+   }
+  ]
+ },
+ {
+  "fullName": "Lưu Thanh Sơn",
+  "email": "sonlt@uit.edu.vn",
+  "username": "sonlt",
+  "photo": "/lecturers/sonlt.jpg",
+  "expertise": [
+   "NLP & Mô hình ngôn ngữ",
+   "Machine Learning & Deep Learning",
+   "Dữ liệu & Phân tích dữ liệu",
+   "Âm thanh & Tiếng nói"
+  ],
+  "topics": [
+   {
+    "title": "Structured Sentiment Analysis on Vietnamese Language",
+    "description": "+ Tham khảo bài báo: https://aclanthology.org/2021.acl-long.263/\nKết quả mong đợi: \n+ Xây dựng được 1 tập dữ liệu phục vụ cho bài toán Structured Sentiment Analysis cho tiếng Việt (đã làm). \n+ Áp dụng kỹ thuật Graph Neural Network cho bài toán. \n+ Sử dụng LLMs với các phương pháp prompting dựa trên graph và relation để phục vụ cho bài toán",
+    "requirements": "- Có kiến thức cơ bản về Machine learning, deep learning NLP.\n- Có kỹ năng lập trình tốt, đặc biệt là ngôn ngữ lập trình Python và các thư viện như Keras, pytorch, Hugging face.\n- Đam mê nghiên cứu, học hỏi kiến thức mới. Siêng năng và chịu khó. Trao đổi thường xuyên với GVHD. \n- Tiếng Anh khá (đọc hiểu tài liệu, bài báo khoa học).\n- Ưu tiên sinh viên năm 1,2 và có định hướng làm NCKH và KLTN.",
+    "maxStudents": 2
+   },
+   {
+    "title": "Multimodal Hateful MEME detection",
+    "description": "Kết quả mong đợi: \n+ Xây dựng được 1 bộ dataset phục vụ cho bài toán trên tiếng Việt (đã làm).\n+ Nghiên cứu các mô hình Multimodal để áp dụng vào cho bài toán.\n+ Ứng dụng LLMs để tăng cường khả năng dự đoán cho bài toán Hate Speech Detection: sử dụng các kỹ thuật promting và các phương pháp trích xuất đặc trưng hiệu quả từ ảnh nhằm tích hợp vào LLMs.\nLink tham khảo 1: https://arxiv.org/pdf/2005.04790.pdf\nLink tham khảo 2: https://aclanthology.org/2022.aacl-srw.5/",
+    "requirements": "- Có kiến thức cơ bản về Machine learning, deep learning NLP.\n- Có kỹ năng lập trình tốt, đặc biệt là ngôn ngữ lập trình Python và các thư viện như Keras, pytorch, Hugging face.\n- Đam mê nghiên cứu, học hỏi kiến thức mới. Siêng năng và chịu khó. Trao đổi thường xuyên với GVHD. \n- Tiếng Anh khá (đọc hiểu tài liệu, bài báo khoa học).\n- Ưu tiên sinh viên năm 1,2 và có định hướng làm NCKH và KLTN.",
+    "maxStudents": 2
+   },
+   {
+    "title": "Legal texts QA on Vietnamese",
+    "description": "+ Hỏi đáp về văn bản pháp luật (các cuộc thi ALQAC 2023, ALQAC 2024). Tập trung vào các kỹ thuật nhằm nâng cao khả năng của LLMs như RAG để trả lời các câu hỏi văn bản pháp luật ở các dạng như: đúng / sai, câu hỏi trắc nghiệm (multiple choice) và câu hỏi tự luận. \n+ Nâng cao: xây dựng bộ ngữ liệu về Multimodal Legal QA cho Tiếng Việt. Tập trung vào domain về biển báo giao thông và hiệu lệnh đèn tín hiệu tại Việt Nam thuộc Luật giao thông đường bộ nhằm tăng cường khả năng hiểu ngôn ngữ đa ngữ cảnh của mô hình.",
+    "requirements": "- Có kiến thức cơ bản về Machine learning, deep learning NLP.\n- Có kỹ năng lập trình tốt, đặc biệt là ngôn ngữ lập trình Python và các thư viện như Keras, pytorch, Hugging face.\n- Đam mê nghiên cứu, học hỏi kiến thức mới. Siêng năng và chịu khó. Trao đổi thường xuyên với GVHD. \n- Tiếng Anh khá (đọc hiểu tài liệu, bài báo khoa học).\n- Ưu tiên sinh viên năm 1,2 và có định hướng làm NCKH và KLTN.",
+    "maxStudents": 2
+   },
+   {
+    "title": "Tăng cường hiệu năng của Fact-checking (FC) trên dữ liệu tiếng Việt.",
+    "description": "Mục tiêu: nghiên cứu phát triển phương pháp nhằm tăng cường cho bài toán xác thực tin trên dữ liệu tiếng Việt. Nội dung nghiên cứu cụ thể:\n+ Multi-task learning and End-to-end system for FC. Tham khảo: https://aclanthology.org/W18-5523/\n+ Fact verification through Question Answering. Tham khảo: https://aclanthology.org/2023.acl-long.581/\n+ Fact verification by reorganized information. Tham khảo: https://arxiv.org/pdf/2404.13985v1\n.....\nCác bộ dữ liệu có sẵn: DSC-2023, ViFactCheck, ViWikiFC, ....",
+    "requirements": "- Có kiến thức cơ bản về Machine learning, deep learning NLP.\n- Có kỹ năng lập trình tốt, đặc biệt là ngôn ngữ lập trình Python và các thư viện như Keras, pytorch, Hugging face.\n- Đam mê nghiên cứu, học hỏi kiến thức mới. Siêng năng và chịu khó. Trao đổi thường xuyên với GVHD. \n- Tiếng Anh khá (đọc hiểu tài liệu, bài báo khoa học).\n- Ưu tiên sinh viên năm 1,2 và có định hướng làm NCKH và KLTN.",
+    "maxStudents": 2
+   },
+   {
+    "title": "TableQA cho tiếng Việt từ ảnh table trong bài viết",
+    "description": "+ Xây dựng tập ngữ liệu cho Tiếng Việt. \n+ Nghiên cứu các phương pháp cho bài toán table understanding từ ảnh, và áp dụng vào các down-stream task",
+    "requirements": "- Có kiến thức cơ bản về Machine learning, deep learning NLP.\n- Có kỹ năng lập trình tốt, đặc biệt là ngôn ngữ lập trình Python và các thư viện như Keras, pytorch, Hugging face.\n- Đam mê nghiên cứu, học hỏi kiến thức mới. Siêng năng và chịu khó. Trao đổi thường xuyên với GVHD. \n- Tiếng Anh khá (đọc hiểu tài liệu, bài báo khoa học).\n- Ưu tiên sinh viên năm 1,2 và có định hướng làm NCKH và KLTN.",
+    "maxStudents": 2
+   }
+  ]
+ },
+ {
+  "fullName": "Huỳnh Văn Tín",
+  "email": "tinhv@uit.edu.vn",
+  "username": "tinhv",
+  "photo": "/lecturers/tinhv.jpg",
+  "expertise": [
+   "NLP & Mô hình ngôn ngữ",
+   "Machine Learning & Deep Learning"
+  ],
+  "topics": [
+   {
+    "title": "Xây dựng ngữ liệu suy luận ngôn ngữ tự nhiên phủ trên nhiều thể loại văn bản khác nhau.",
+    "description": "Bài báo liên quan:\n- A Broad-Coverage Challenge Corpus for Sentence Understanding through Inference\n( https://aclanthology.org/N18-1101/ )\n- A large annotated corpus for learning natural language inference\n( https://aclanthology.org/D15-1075/ )\n- ViNLI: A Vietnamese Corpus for Studies on Open-Domain Natural Language Inference (https://aclanthology.org/2022.coling-1.339/)",
+    "requirements": "Sinh viên tuân thủ làm việc theo kế hoạch, báo cáo định kỳ, có khả năng sáng tạo và không ngừng học hỏi. Ưu tiên sinh viên năm 2, 3.",
+    "maxStudents": 2
+   },
+   {
+    "title": "Kiểm tra và xác thực nội dung báo chí",
+    "description": "Bài báo liên quan: \n- FEVER: a Large-scale Dataset for Fact Extraction and VERification\n( https://aclanthology.org/N18-1074/)\n- “Liar, Liar Pants on Fire”: A New Benchmark Dataset for Fake News Detection ( https://aclanthology.org/P17-2067/ )",
+    "requirements": "Sinh viên tuân thủ làm việc theo kế hoạch, báo cáo định kỳ, có khả năng sáng tạo và không ngừng học hỏi. Ưu tiên sinh viên năm 2, 3.",
+    "maxStudents": 2
+   },
+   {
+    "title": "Khai khác kiến thức ngoài (External Knowledge) để tăng cường mô hình suy luận ngôn ngữ tự nhiên",
+    "description": "Bài báo liên quan:\n- Neural Natural Language Inference Models Enhanced with External Knowledge\n(https://aclanthology.org/P18-1224.pdf)\n- https://arxiv.org/pdf/1809.05724.pdf\n- Improving Natural Language Inference Using External Knowledge in the Science Questions Domain\n(https://dl.acm.org/doi/pdf/10.1609/aaai.v33i01.33017208)\n- Does External Knowledge Help Explainable Natural Language Inference? Automatic Evaluation vs. Human Ratings\n(https://aclanthology.org/2021.blackboxnlp-1.3.pdf)",
+    "requirements": "Sinh viên tuân thủ làm việc theo kế hoạch, báo cáo định kỳ, có khả năng sáng tạo và không ngừng học hỏi. Ưu tiên sinh viên năm 2, 3.",
+    "maxStudents": 2
+   }
+  ]
+ },
+ {
+  "fullName": "Trần Quốc Khánh",
+  "email": "khanhtq@uit.edu.vn",
+  "username": "khanhtq",
+  "photo": null,
+  "expertise": [
+   "NLP & Mô hình ngôn ngữ",
+   "Machine Learning & Deep Learning",
+   "Dữ liệu & Phân tích dữ liệu"
+  ],
+  "topics": [
+   {
+    "title": "Trích xuất và phân loại quan hệ ngữ nghĩa trong các bài báo khoa học (Semantic Relation Extraction and Classification in Scientific Papers)",
+    "description": "Tóm tắt đề tài:\n- Xây dựng bộ dữ liệu bao gồm phần tóm tắt các bài báo từ ACL Anthology, IEEE, Springer với các thực thể được chú thích trước đại diện cho các khái niệm. \n- Hai loại nhiệm vụ được đề xuất:\n+ Xác định các cặp thực thể là thể hiện của quan hệ ngữ nghĩa nào trong số sáu quan hệ: USAGE, RESULT, MODEL, PART_WHOLE, TOPIC, COMPARISON (nhiệm vụ trích xuất - Information Extraction),\n+ Phân loại các thể hiện thành một trong sáu loại quan hệ ngữ nghĩa (nhiệm vụ phân loại - Classification).\nCác bài báo liên quan:\n- SemEval-2018 Task 7: Semantic Relation Extraction and Classification in Scientific Papers https://aclanthology.org/S18-1111/ \n- Semantic relation extraction using sequential and tree-structured LSTM with attention https://www.sciencedirect.com/science/article/abs/pii/S0020025519308515 \n- Reproducing Neural Ensemble Classifier for Semantic Relation Extraction in Scientific Papers https://aclanthology.org/2020.lrec-1.684/",
+    "requirements": "- Sinh viên cần phải tuân thủ các quy định, yêu cầu, đạo đức của nhóm nghiên cứu và trường đại học.\n- Sinh viên cần sáng tạo, có khả năng đưa ra các ý tưởng mới và có tinh thần trách nhiệm cao trong việc thực hiện nghiên cứu.\n- Sinh viên có tinh thần chủ động, sẵn sàng tham gia các buổi họp và trao đổi với giáo viên hướng dẫn và các thành viên khác trong nhóm nghiên cứu.\n- Sinh viên cần chăm chỉ và có sự cam kết với đề tài nghiên cứu, hoàn thành báo cáo tiến độ đúng thời hạn và đạt được các mục tiêu đã đề ra.\n- Sinh viên giữ bí mật thông tin nghiên cứu và không sử dụng kết quả nghiên cứu cho mục đích cá nhân.",
+    "maxStudents": 2
+   },
+   {
+    "title": "Target-Aspect-Sentiment Joint Detection for Aspect-Based Sentiment Analysis",
+    "description": "Tóm tắt đề tài:\n- Phát triển các phương pháp dựa trên học sâu để phát hiện mối liên hệ giữa khía cạnh (aspect), mục tiêu (target) và cảm xúc (sentiment). \n- Với mỗi cặp khía cạnh (aspect) - cảm xúc (sentiment) đã cho, bài toán xác định liệu các mục tiêu (target) có tồn tại hay không (classification) và trích xuất tất cả các mục tiêu (nhiệm vụ sequence labelling - Information Extraction).\nCác bài báo liên quan:\n- Target-Aspect-Sentiment Joint Detection for Aspect-Based Sentiment Analysis https://ojs.aaai.org/index.php/AAAI/article/view/6447 \n- Multiple-element joint detection for Aspect-Based Sentiment Analysis https://www.sciencedirect.com/science/article/abs/pii/S0950705121003361 \n- Joint Multi-modal Aspect-Sentiment Analysis with Auxiliary Cross-modal Relation Detection https://aclanthology.org/2021.emnlp-main.360/",
+    "requirements": "- Sinh viên cần phải tuân thủ các quy định, yêu cầu, đạo đức của nhóm nghiên cứu và trường đại học.\n- Sinh viên cần sáng tạo, có khả năng đưa ra các ý tưởng mới và có tinh thần trách nhiệm cao trong việc thực hiện nghiên cứu.\n- Sinh viên có tinh thần chủ động, sẵn sàng tham gia các buổi họp và trao đổi với giáo viên hướng dẫn và các thành viên khác trong nhóm nghiên cứu.\n- Sinh viên cần chăm chỉ và có sự cam kết với đề tài nghiên cứu, hoàn thành báo cáo tiến độ đúng thời hạn và đạt được các mục tiêu đã đề ra.\n- Sinh viên giữ bí mật thông tin nghiên cứu và không sử dụng kết quả nghiên cứu cho mục đích cá nhân.",
+    "maxStudents": 2
+   },
+   {
+    "title": "Xác minh tuyên bố và tìm kiếm bằng chứng (Statement Verification and Evidence Finding)",
+    "description": "Tóm tắt đề tài:\n⁃ Classification: Dữ liệu có hỗ trợ cho tuyên bố đã cho không?\n⁃ Information Extraction: Những dữ kiện nào trong dữ liệu cung cấp bằng chứng cho tuyên bố đó?\nCác bài báo liên quan:\n- SemEval-2021 Task 9: Fact Verification and Evidence Finding for Tabular Data in Scientific Documents (SEM-TAB-FACTS) https://aclanthology.org/2021.semeval-1.39/ \n- Reasoning Over Semantic-Level Graph for Fact Checking https://paperswithcode.com/paper/reasoning-over-semantic-level-graph-for-fact \n- Hierarchical Evidence Set Modeling for Automated Fact Extraction and Verification https://aclanthology.org/2020.emnlp-main.627/",
+    "requirements": "- Sinh viên cần phải tuân thủ các quy định, yêu cầu, đạo đức của nhóm nghiên cứu và trường đại học.\n- Sinh viên cần sáng tạo, có khả năng đưa ra các ý tưởng mới và có tinh thần trách nhiệm cao trong việc thực hiện nghiên cứu.\n- Sinh viên có tinh thần chủ động, sẵn sàng tham gia các buổi họp và trao đổi với giáo viên hướng dẫn và các thành viên khác trong nhóm nghiên cứu.\n- Sinh viên cần chăm chỉ và có sự cam kết với đề tài nghiên cứu, hoàn thành báo cáo tiến độ đúng thời hạn và đạt được các mục tiêu đã đề ra.\n- Sinh viên giữ bí mật thông tin nghiên cứu và không sử dụng kết quả nghiên cứu cho mục đích cá nhân.",
+    "maxStudents": 2
+   },
+   {
+    "title": "Factual Error Correction",
+    "description": "Mô tả bài toán: Bài toán Sửa lỗi Sự thật (Factual Error Correction - FEC) tập trung vào việc tự động chỉnh sửa các phát ngôn sai lệch với ít thay đổi nhất có thể. Bài toán nhằm giải quyết thách thức trong việc xử lý thông tin không chính xác một cách hiệu quả và chính xác. Động lực nghiên cứu xuất phát từ nhu cầu giảm thiểu sự phụ thuộc vào dữ liệu huấn luyện lớn và khả năng xử lý kém hiệu quả các lỗi sai lệch trong dữ liệu. \nMục tiêu: Phát triển một phương pháp có thể nhận diện và sửa chữa các sai sót một cách chính xác và phù hợp, qua đó cải thiện độ tin cậy của thông tin truyền đạt. \nYêu cầu: Đạt được hiệu quả cao trong việc sửa lỗi mà không cần sự can thiệp sâu rộng hoặc gây ra các sửa đổi lớn, giữ nguyên bản chất và ý nghĩa của thông tin ban đầu. \nBộ dữ liệu tham khảo: ViFactCheck, ISE-DSC01, FEVER, FEVEROUS, MultiFC, (Tự xây dựng DAG) \nBài báo tham khảo: https://ojs.aaai.org/index.php/AAAI/article/view/26485/",
+    "requirements": "- Sinh viên cần phải tuân thủ các quy định, yêu cầu, đạo đức của nhóm nghiên cứu và trường đại học.\n- Sinh viên cần sáng tạo, có khả năng đưa ra các ý tưởng mới và có tinh thần trách nhiệm cao trong việc thực hiện nghiên cứu.\n- Sinh viên có tinh thần chủ động, sẵn sàng tham gia các buổi họp và trao đổi với giáo viên hướng dẫn và các thành viên khác trong nhóm nghiên cứu.\n- Sinh viên cần chăm chỉ và có sự cam kết với đề tài nghiên cứu, hoàn thành báo cáo tiến độ đúng thời hạn và đạt được các mục tiêu đã đề ra.\n- Sinh viên giữ bí mật thông tin nghiên cứu và không sử dụng kết quả nghiên cứu cho mục đích cá nhân.",
+    "maxStudents": 2
+   },
+   {
+    "title": "Exploring Faithful Rationale for Multi-Hop Fact Verification",
+    "description": "Mô tả bài toán: Bài toán “Exploring Faithful Rationale for Multi-Hop Fact Verification” khai thác sự cần thiết của việc giải thích trong các mô hình xác minh thông tin phức tạp. Nghiên cứu đề xuất giải pháp tiên tiến tập trung vào việc rút trích \"rationale\" - các phần dữ liệu quan trọng ảnh hưởng đến kết quả dự đoán. Phương pháp không chỉ tập trung vào thông tin ngữ nghĩa của từng bằng chứng mà còn khai thác mối quan hệ tương tác giữa chúng, từ đó nâng cao độ chính xác và minh bạch của quá trình xác minh thông tin.\nBộ dữ liệu tham khảo: ViFactCheck, ISE-DSC01, FEVER, FEVEROUS, MultiFC, (Tự xây dựng DAG) \nBài báo tham khảo: https://ojs.aaai.org/index.php/AAAI/article/view/26591",
+    "requirements": "- Sinh viên cần phải tuân thủ các quy định, yêu cầu, đạo đức của nhóm nghiên cứu và trường đại học.\n- Sinh viên cần sáng tạo, có khả năng đưa ra các ý tưởng mới và có tinh thần trách nhiệm cao trong việc thực hiện nghiên cứu.\n- Sinh viên có tinh thần chủ động, sẵn sàng tham gia các buổi họp và trao đổi với giáo viên hướng dẫn và các thành viên khác trong nhóm nghiên cứu.\n- Sinh viên cần chăm chỉ và có sự cam kết với đề tài nghiên cứu, hoàn thành báo cáo tiến độ đúng thời hạn và đạt được các mục tiêu đã đề ra.\n- Sinh viên giữ bí mật thông tin nghiên cứu và không sử dụng kết quả nghiên cứu cho mục đích cá nhân.",
+    "maxStudents": 2
+   }
+  ]
+ },
+ {
+  "fullName": "Nguyễn Đức Vũ",
+  "email": "vund@uit.edu.vn",
+  "username": "vund",
+  "photo": null,
+  "expertise": [
+   "Machine Learning & Deep Learning"
+  ],
+  "topics": [
+   {
+    "title": "Syntax, Parsing and their Applications",
+    "description": "",
+    "requirements": "Sinh viên chăm chỉ.",
+    "maxStudents": 2
+   }
+  ]
+ },
+ {
+  "fullName": "Đặng Văn Thìn",
+  "email": "thindv@uit.edu.vn",
+  "username": "thindv",
+  "photo": null,
+  "expertise": [
+   "NLP & Mô hình ngôn ngữ",
+   "Machine Learning & Deep Learning"
+  ],
+  "topics": [
+   {
+    "title": "Tham gia các cuộc shared-task học thuật về các bài toán XLNN-TN như SemEval, VLSP, CodaLab, v.v. để tích lũy khả năng nghiên cứu, kiến thức về lĩnh vực NLP. Bên cạnh đó phát triển các kỹ năng như đọc tài liệu, tìm kiếm tài liệu, phát triển các kỹ thuât NLP",
+    "description": "",
+    "requirements": "Chăm chỉ có tính cầu tiến, muốn phát triển các kỹ thuật, khả năng kiến thức về lĩnh vực Xử lý ngôn ngữ tự nhiên. Khuyến khích các bạn định hướng làm về lĩnh vực NLP sẽ phù hợp hơn với anh.",
+    "maxStudents": 2
+   },
+   {
+    "title": "Nếu bạn nào muốn theo hướng nghiên cứu thì sẽ được gợi ý các đề tài phù hợp với khả năng hoặc tham gia các đề tài NCKH, NCKH sinh viên hoặc đề tài đặt hàng phát triển riêng về lĩnh vực Xử lý ngôn ngữ NLP.",
+    "description": "",
+    "requirements": "Chăm chỉ có tính cầu tiến, muốn phát triển các kỹ thuật, khả năng kiến thức về lĩnh vực Xử lý ngôn ngữ tự nhiên. Khuyến khích các bạn định hướng làm về lĩnh vực NLP sẽ phù hợp hơn với anh.",
+    "maxStudents": 2
+   }
+  ]
+ },
+ {
+  "fullName": "Dương Việt Hằng",
+  "email": "hangdv@uit.edu.vn",
+  "username": "hangdv",
+  "photo": null,
+  "expertise": [
+   "NLP & Mô hình ngôn ngữ",
+   "Computer Vision & Ảnh y khoa",
+   "Machine Learning & Deep Learning"
+  ],
+  "topics": [
+   {
+    "title": "Các đề tài liên quan đến Topic modeling",
+    "description": "Link tham khảo và papers\nhttps://www.frontiersin.org/articles/10.3389/frai.2020.00042/full\nhttps://www.datasciencecentral.com/topic-modeling-algorithms-techniques-and-application/\nhttps://github.com/derekgreene/topic-model-tutorial/tree/master\nhttps://www.mdpi.com/1999-4893/15/5/136\nhttps://arxiv.org/pdf/2105.13440.pdf\nhttp://www.joonseok.net/papers/lensnmf.pdf\nhttps://www.sciencedirect.com/science/article/pii/S1532046422000508\n\nCụ thể:\n- Tìm hiểu tổng quan vể topic modeling: Algorithms, Techniques, and Application\n- Nghiên cứu và phát triển kỹ thuật NMF (Nonnegative matrix factorization) cho topic modeling",
+    "requirements": "- Có kiến thức cơ bản về Machine learning, Deep learning, NLP\n- Có kỹ năng lập trình tốt, đặc biệt là ngôn ngữ lập trình Python, Matlab.\n- Đam mê nghiên cứu, học hỏi kiến thức mới. Siêng năng và chịu khó. Trao đổi thường xuyên với GVHD. \n- Tiếng Anh tốt (đọc hiểu tài liệu, bài báo và trình bày ở hội nghị).",
+    "maxStudents": 2
+   },
+   {
+    "title": "Các đề tài liên quan đến Anomaly detection",
+    "description": "Link tham khảo và papers\nhttps://arxiv.org/abs/2007.02500\nhttps://paperswithcode.com/dataset/mvtecad\nhttps://arxiv.org/abs/1901.03407\nhttps://github.com/msminhas93/anomaly-detection-using-autoencoders\nhttps://www.mdpi.com/2077-0472/11/11/1083\nhttps://link.springer.com/article/10.1007/s10618-023-00931-x?utm_source=xmol&utm_medium=affiliate&utm_content=meta&utm_campaign=DDCN_1_GL01_metadata\n\nCụ thể:\n- Nghiên cứu các kỹ thuật học sâu cho anomaly detection.\n- Xác định bất thường trên ảnh (ảnh y khoa, ảnh sản phẩm công nghiệp,…)",
+    "requirements": "- Có kiến thức cơ bản về Machine learning, Deep learning, NLP\n- Có kỹ năng lập trình tốt, đặc biệt là ngôn ngữ lập trình Python, Matlab.\n- Đam mê nghiên cứu, học hỏi kiến thức mới. Siêng năng và chịu khó. Trao đổi thường xuyên với GVHD. \n- Tiếng Anh tốt (đọc hiểu tài liệu, bài báo và trình bày ở hội nghị).",
+    "maxStudents": 2
+   },
+   {
+    "title": "Các đề tài liên quan đến Sentiment analysis",
+    "description": "Link tham khảo và papers\nhttps://thesai.org/Publications/ViewPaper?Volume=14&Issue=3&Code=IJACSA&SerialNo=20\nhttps://github.com/jonathanoheix/Sentiment-analysis-with-hotel-reviews/blob/master/Sentiment%20analysis%20with%20hotel%20reviews.ipynb\nhttps://github.com/topics/hotel-review-sentiments\nhttps://www.sciencedirect.com/science/article/pii/S1877050923000868\nhttps://www.frontiersin.org/articles/10.3389/frai.2022.836809/full\n\nCụ thể:\n- Nghiên cứu các kỹ thuật ML và NLP cho Sentiment analysis.\n- Dự đoán giá/khuynh hướng cổ phiếu (stock price/trend prediction), phân tích đánh giá của khách hàng (customer review sentiment analysis),…",
+    "requirements": "- Có kiến thức cơ bản về Machine learning, Deep learning, NLP\n- Có kỹ năng lập trình tốt, đặc biệt là ngôn ngữ lập trình Python, Matlab.\n- Đam mê nghiên cứu, học hỏi kiến thức mới. Siêng năng và chịu khó. Trao đổi thường xuyên với GVHD. \n- Tiếng Anh tốt (đọc hiểu tài liệu, bài báo và trình bày ở hội nghị).",
+    "maxStudents": 2
+   }
+  ]
+ },
+ {
+  "fullName": "Nghi Hoàng Khoa",
+  "email": "khoanh@uit.edu.vn",
+  "username": "khoanh",
+  "photo": null,
+  "expertise": [
+   "Machine Learning & Deep Learning",
+   "An toàn thông tin"
+  ],
+  "topics": [
+   {
+    "title": "Explainable AI for Android Malware Detection using Reinforcement Learning",
+    "description": "",
+    "requirements": "Sinh viên chăm chỉ, có thể xếp làm việc tại PTN An toàn thông tin ít nhất 1 buổi/tuần để trao đổi với GV",
+    "maxStudents": 2
+   },
+   {
+    "title": "A framework for Android malware detection using Reinforcement Learning against GAN-generated adversarial examples.",
+    "description": "",
+    "requirements": "Sinh viên chăm chỉ, có thể xếp làm việc tại PTN An toàn thông tin ít nhất 1 buổi/tuần để trao đổi với GV",
+    "maxStudents": 2
+   },
+   {
+    "title": "Transferability of adversarial examples in Reinforcement Learning-based malware detection",
+    "description": "",
+    "requirements": "Sinh viên chăm chỉ, có thể xếp làm việc tại PTN An toàn thông tin ít nhất 1 buổi/tuần để trao đổi với GV",
+    "maxStudents": 2
+   }
+  ]
+ },
+ {
+  "fullName": "Nguyễn Hiếu Nghĩa",
+  "email": "nghiangh@uit.edu.vn",
+  "username": "nghiangh",
+  "photo": "/lecturers/nghiangh.jpg",
+  "expertise": [
+   "NLP & Mô hình ngôn ngữ",
+   "Computer Vision & Ảnh y khoa",
+   "Machine Learning & Deep Learning"
+  ],
+  "topics": [
+   {
+    "title": "Vision - Language Alignment:",
+    "description": "- Finding the most appropriate method to model the alignment between images and and Vietnamese language.\n- Finding how images enhance the visual aspect of Vietnamese texts, so improve performance of multimodal models.\n- Finding how language enhance the ideal aspect of images, so improve performance of multimodal models.\n- Finding how to extend the LLMs with vision modality to help them understand visual information.\n- Target to the construction of Large Multimodal Models (LMMs).\n\nDirections:\n- Probabilistic models which can be appropriate with Vietnamese linguistics models.\n- Bilinear functions for incorporating information from images and Vietnamese texts.",
+    "requirements": "Siêng năng, chịu khó tìm tòi kiến thức mới, không ngại gặp bài toán khó.",
+    "maxStudents": 2
+   }
+  ]
+ },
+ {
+  "fullName": "Nguyễn Tấn Hoàng Phước",
+  "email": "phuocnth@uit.edu.vn",
+  "username": "phuocnth",
+  "photo": "/lecturers/phuocnth.jpg",
+  "expertise": [
+   "Machine Learning & Deep Learning",
+   "Âm thanh & Tiếng nói",
+   "Hệ thống thông minh"
+  ],
+  "topics": [
+   {
+    "title": "Định hướng nghiên cứu khoa học:",
+    "description": "* Agentic AI, MultiAgents AI Systems.\n* Human Digital Twin.\n* Speech Processing.",
+    "requirements": "Tiếng Anh đọc tốt tài liệu chuyên ngành. \nKhả năng tự tìm tòi học hỏi. \nĐiểm TB: 8.0 trở lên.",
+    "maxStudents": 2
+   },
+   {
+    "title": "Định hướng ứng dụng",
+    "description": "* Thị giác máy tính.\n* AI Agent Systems.\n* Phân tích và Khai phá dữ liệu đa thể thức.",
+    "requirements": "Tiếng Anh đọc tốt tài liệu chuyên ngành. \nKhả năng tự tìm tòi học hỏi. \nĐiểm TB: 7.5 trở lên.",
+    "maxStudents": 2
+   }
+  ]
+ },
+ {
+  "fullName": "Hà Minh Tân",
+  "email": "tanhm@uit.edu.vn",
+  "username": "tanhm",
+  "photo": "/lecturers/tanhm.jpg",
+  "expertise": [
+   "Machine Learning & Deep Learning",
+   "Dữ liệu & Phân tích dữ liệu",
+   "Âm thanh & Tiếng nói"
+  ],
+  "topics": [
+   {
+    "title": "Xây dựng, tối ưu mô hình AI, phương pháp học cho nhóm bài toán phân tích âm thanh, tách âm thanh, phân loại, phân đoạn âm thanh, tăng cường âm thanh",
+    "description": "",
+    "requirements": "Sinh viên tuân thủ làm việc có kế hoạch, báo cáo định kỳ, có khả năng sáng tạo và không ngừng học hỏi.",
+    "maxStudents": 2
+   },
+   {
+    "title": "Xây dựng ứng dụng, tối ưu mô hình, giải thuật, phương pháp học cho nhóm các bài toán phân đoạn, phân loại, dự đoán, tăng cường ảnh y học.",
+    "description": "",
+    "requirements": "Sinh viên tuân thủ làm việc có kế hoạch, báo cáo định kỳ, có khả năng sáng tạo và không ngừng học hỏi.",
+    "maxStudents": 2
+   },
+   {
+    "title": "AI để tự động thiết kế và đánh giá kiến trúc microservices, kết hợp semantic embeddings và phân tích mạng cơ sở hạ tần dữ liệu lớn",
+    "description": "",
+    "requirements": "Sinh viên tuân thủ làm việc có kế hoạch, báo cáo định kỳ, có khả năng sáng tạo và không ngừng học hỏi.",
+    "maxStudents": 2
+   },
+   {
+    "title": "Xây dựng ứng dụng, tối ưu mô hình, giải thuật, phương pháp học cho nhóm các bài toán chuyển đổi giọng nói tự động (speech-to-text), tổng hợp giọng nói (text-to-speech), phân tích bài đàm thoại.",
+    "description": "",
+    "requirements": "Sinh viên tuân thủ làm việc có kế hoạch, báo cáo định kỳ, có khả năng sáng tạo và không ngừng học hỏi.",
+    "maxStudents": 2
+   }
+  ]
+ }
+]
